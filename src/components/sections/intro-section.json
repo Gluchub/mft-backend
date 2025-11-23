@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_sections_intro_sections",
+  "info": {
+    "displayName": "Intro Section"
+  },
+  "options": {},
+  "attributes": {
+    "Heading": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

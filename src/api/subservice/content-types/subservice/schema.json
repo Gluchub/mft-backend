@@ -1,0 +1,74 @@
+{
+  "kind": "collectionType",
+  "collectionName": "subservices",
+  "info": {
+    "singularName": "subservice",
+    "pluralName": "subservices",
+    "displayName": "Subservice"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    },
+    "Slug": {
+      "type": "uid",
+      "targetField": "Title"
+    },
+    "Category": {
+      "type": "enumeration",
+      "enum": [
+        "crm-consultants",
+        "digital-marketing",
+        "e-commerce",
+        "email-sms-campaigns",
+        "google-app-scripting",
+        "online-courses",
+        "project-management",
+        "real-estate",
+        "scripting-automation",
+        "seo",
+        "web-development",
+        "wordpress-development"
+      ]
+    },
+    "Cover": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "hero": {
+      "type": "component",
+      "component": "sections.hero-section",
+      "repeatable": false
+    },
+    "intro": {
+      "type": "component",
+      "component": "sections.intro-section",
+      "repeatable": false
+    },
+    "steps": {
+      "type": "component",
+      "component": "sections.steps-section",
+      "repeatable": true
+    },
+    "stats": {
+      "type": "component",
+      "component": "sections.stats-section",
+      "repeatable": true
+    },
+    "automationDelivery": {
+      "type": "component",
+      "component": "sections.automation-delivery",
+      "repeatable": true
+    }
+  }
+}

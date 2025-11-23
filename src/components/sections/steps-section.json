@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_sections_steps_sections",
+  "info": {
+    "displayName": "Steps Section"
+  },
+  "options": {},
+  "attributes": {
+    "Number": {
+      "type": "integer"
+    },
+    "Title": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

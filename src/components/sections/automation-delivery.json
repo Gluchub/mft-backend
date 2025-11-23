@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_sections_automation_deliveries",
+  "info": {
+    "displayName": "Automation Delivery"
+  },
+  "options": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

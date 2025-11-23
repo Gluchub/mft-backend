@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_sections_stats_sections",
+  "info": {
+    "displayName": "Stats Section"
+  },
+  "options": {},
+  "attributes": {
+    "Percentage": {
+      "type": "integer"
+    },
+    "Title": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}
